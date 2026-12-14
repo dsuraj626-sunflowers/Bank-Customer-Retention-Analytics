@@ -1,14 +1,7 @@
 # Customer Engagement & Product Utilization Analytics for Retention Strategy
-Unified Mentor | Project ID 26340 | 2025 European Bank cohort
 
-## Submission checklist
-- Research_Paper.pdf: EDA, validation, findings, methodology, recommendations and limitations.
-- Executive_Summary.pdf: one-page government stakeholder brief.
-- app.py: Streamlit dashboard with four modules and adjustable engagement, geography, product, balance and salary filters.
-- analysis.py: reproducible Python cleaning, KPI calculation and group analysis.
-- analysis.sql / run_sql.py: SQLite analysis with exported query results.
-- outputs/: cleaned CSV, aggregate results, charts and SQL outputs.
-- Excel_Analysis.xlsx: analysis summary, KPI formulas and group tables.
+
+
 
 ## Run locally on Windows
 1. Extract the ZIP. Open the extracted Bank_Retention_Project folder in VS Code or File Explorer.
